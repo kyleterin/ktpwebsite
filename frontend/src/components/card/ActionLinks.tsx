@@ -16,9 +16,9 @@ interface Channel {
 
 const CHANNELS: Channel[] = [
   { key: "email", title: "Email", value: CARD.email, href: `mailto:${CARD.email}`, badge: "Fastest response", copyValue: CARD.email, Icon: Mail },
-  { key: "phone", title: "Direct Mobile", value: CARD.phoneDisplay, href: `tel:${CARD.phoneRaw}`, badge: "Urgent production only", copyValue: CARD.phoneRaw, Icon: PhoneCall },
+  { key: "phone", title: "Direct Mobile", value: CARD.phoneDisplay, href: `tel:${CARD.phoneRaw}`, badge: "Urgent requests", copyValue: CARD.phoneRaw, Icon: PhoneCall },
   { key: "whatsapp", title: "WhatsApp", value: "Chat directly", href: CARD.whatsapp, badge: "Instant message", copyValue: CARD.whatsapp, Icon: MessageSquare },
-  { key: "booking", title: "Book a 15-min intro", value: CARD.bookingHandle, href: CARD.booking, badge: "Tour / gig scoping", copyValue: CARD.booking, Icon: Calendar },
+  { key: "booking", title: "Book a 15-min intro", value: CARD.bookingHandle, href: CARD.booking, badge: "Project & client scoping", copyValue: CARD.booking, Icon: Calendar },
   { key: "instagram", title: "Instagram", value: CARD.instagramHandle, href: CARD.instagram, badge: "Touring BTS", copyValue: CARD.instagram, Icon: Instagram },
   { key: "linkedin", title: "LinkedIn", value: CARD.linkedinHandle, href: CARD.linkedin, badge: "Credits & endorsements", copyValue: CARD.linkedin, Icon: Linkedin },
 ];

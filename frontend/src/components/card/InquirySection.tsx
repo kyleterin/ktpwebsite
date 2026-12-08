@@ -83,7 +83,7 @@ export default function InquirySection() {
               <DialogContent className="sm:max-w-md" data-testid="quick-inquiry-dialog">
                 <DialogHeader>
                   <DialogTitle className="font-heading text-lg font-bold uppercase tracking-tight">
-                    Production brief
+                    Project brief
                   </DialogTitle>
                   <DialogDescription>Thirty seconds. Straight to my inbox.</DialogDescription>
                 </DialogHeader>

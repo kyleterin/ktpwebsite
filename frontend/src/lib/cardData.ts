@@ -3,10 +3,11 @@ export const CARD = {
   name: "Kyle-Terin Phillip",
   line1: "KYLE-TERIN",
   line2: "PHILLIP",
-  role: "Production Coordinator & Personal Assistant",
+  role: "Production Coordinator & High-Profile Client Assistant",
+  overline: "Events — High-Profile Clients — Brand & Creative",
   location: "Las Vegas / Los Angeles",
   travel: "Global travel ready",
-  availability: "Available for Q3/Q4",
+  availability: "Booking 2027",
   email: "kyle.terin@gmail.com",
   phoneDisplay: "702-683-7082",
   phoneRaw: "+17026837082",
@@ -15,9 +16,9 @@ export const CARD = {
   instagramHandle: "@kyleterin",
   linkedin: "https://www.linkedin.com/in/kyle-terin-phillip-43b613117/",
   linkedinHandle: "in/kyle-terin-phillip",
-  booking: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Intro%20Call%20%E2%80%94%20Kyle-Terin%20Phillip&details=15-minute%20intro%20call%20to%20scope%20production%20support.&add=kyle.terin@gmail.com",
+  booking: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Intro%20Call%20%E2%80%94%20Kyle-Terin%20Phillip&details=15-minute%20intro%20call%20to%20scope%20your%20project.&add=kyle.terin@gmail.com",
   bookingHandle: "Google Calendar invite",
-  note: "VIP logistics, artist relations, touring & corporate production — Las Vegas based, travel ready.",
+  note: "High-profile client support, live events & experiential, brand partnerships — Las Vegas based, travel ready.",
   vcfFilename: "kyle-terin-phillip.vcf",
 };
 
@@ -37,12 +38,45 @@ export const MARQUEE_ITEMS = [
   "HARD SUMMER",
   "COPA AMÉRICA",
   "SOFI STADIUM",
+  "SAMSUNG CES",
+  "THE FEMALE QUOTIENT × AWS RE:INVENT",
+];
+
+// The three things Kyle-Terin sells. Credits name events, not the people assisted,
+// so the client-support pillar stays discreet.
+export interface Pillar {
+  key: string;
+  title: string;
+  line: string;
+  credits: string[];
+}
+
+export const PILLARS: Pillar[] = [
+  {
+    key: "client-support",
+    title: "High-Profile Client Support",
+    line: "Discreet, ahead-of-the-ask support for artists, executives and VIPs: travel, schedules, transport and everything backstage.",
+    credits: ["NKOTB Residency", "Oracle AI World", "Samsung CES — VIP PA", "Copa América — leadership transport"],
+  },
+  {
+    key: "events",
+    title: "Events & Experiential",
+    line: "Production coordination from load-in to last call, across stadiums, residencies, festivals and keynotes.",
+    credits: ["Kendrick Lamar — The Pop Out", "Cowboy Carter Tour", "EDC", "iHeartRadio Music Festival"],
+  },
+  {
+    key: "brand",
+    title: "Brand, Culture & Creative",
+    line: "Brand partnerships and culture-led activations, with the creative eye to make them look right.",
+    credits: ["Dove Men × NicVans at LIV Beach", "Jack's Garage × McLaren — F1 Las Vegas", "The Female Quotient at AWS re:Invent"],
+  },
 ];
 
 export const PRODUCTION_TYPES = [
   "Live Tour / Festival",
   "Corporate Keynote",
   "Experiential / Brand",
-  "Personal Assistance",
+  "High-Profile Client Support",
+  "Creative / Design",
   "Something Else",
 ];

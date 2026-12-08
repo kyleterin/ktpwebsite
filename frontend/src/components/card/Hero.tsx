@@ -52,7 +52,7 @@ export default function Hero({ base = 1.55 }: { base?: number }) {
           className="mb-5 font-mono text-xs uppercase tracking-[0.3em] text-zinc-300"
           data-testid="hero-overline"
         >
-          Freelance — Production Coordination / Personal Assistance
+          {CARD.overline}
         </motion.p>
 
         <h1

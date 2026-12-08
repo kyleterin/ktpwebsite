@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/sonner";
 import TopBar from "@/components/card/TopBar";
 import Hero from "@/components/card/Hero";
 import Marquee from "@/components/card/Marquee";
+import Pillars from "@/components/card/Pillars";
 import ActionLinks from "@/components/card/ActionLinks";
 import InquirySection from "@/components/card/InquirySection";
 import Footer from "@/components/card/Footer";
@@ -64,6 +65,7 @@ export default function Home() {
         <TopBar />
         <Hero base={heroBase} />
         <Marquee />
+        <Pillars />
         <ActionLinks />
         <InquirySection />
         <Footer />
