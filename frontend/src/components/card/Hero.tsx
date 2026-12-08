@@ -63,6 +63,16 @@ export default function Hero({ base = 1.55 }: { base?: number }) {
           <MaskedLine text={CARD.line2} index={1} base={base} className="text-stroke" />
         </h1>
 
+        <motion.p
+          data-testid="hero-tagline"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, ease: EASE, delay: BASE_DELAY + 0.45 }}
+          className="mt-6 max-w-xl font-serif text-xl italic leading-snug text-amber-400/90 sm:text-2xl"
+        >
+          {CARD.tagline}
+        </motion.p>
+
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}

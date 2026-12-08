@@ -5,6 +5,7 @@ export const CARD = {
   line2: "PHILLIP",
   role: "Production Coordinator & High-Profile Client Assistant",
   overline: "Events — High-Profile Clients — Brand & Creative",
+  tagline: "Trusted backstage by multi-platinum headliners and Fortune 500 leadership.",
   location: "Las Vegas / Los Angeles",
   travel: "Global travel ready",
   availability: "Booking 2027",
@@ -55,8 +56,8 @@ export const PILLARS: Pillar[] = [
   {
     key: "client-support",
     title: "High-Profile Client Support",
-    line: "Discreet, ahead-of-the-ask support for artists, executives and VIPs: travel, schedules, transport and everything backstage.",
-    credits: ["NKOTB Residency", "Oracle AI World", "Samsung CES — VIP PA", "Copa América — leadership transport"],
+    line: "Discreet, ahead-of-the-ask support for multi-platinum headliners, a billionaire tech founder and Fortune 500 C-suite, and FIFA leadership: travel, schedules, transport and everything backstage.",
+    credits: ["Vegas residencies — artist support", "Oracle AI World — founder & C-suite", "Samsung CES — VIP PA", "Copa América — FIFA/CONMEBOL transport"],
   },
   {
     key: "events",
