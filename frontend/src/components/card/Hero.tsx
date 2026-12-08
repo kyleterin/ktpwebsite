@@ -4,6 +4,7 @@ import { Calendar, Download, MapPin } from "lucide-react";
 import { toast } from "sonner";
 import { CARD, IMAGES } from "@/lib/cardData";
 import { downloadVCard } from "@/lib/vcard";
+import { useRotation } from "@/lib/useRotation";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -27,6 +28,7 @@ export default function Hero({ base = 1.55 }: { base?: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
   const imgY = useTransform(scrollYProgress, [0, 1], [0, 70]);
+  const active = useRotation(IMAGES.hero.length, 6000);
 
   return (
     <section
@@ -34,13 +36,21 @@ export default function Hero({ base = 1.55 }: { base?: number }) {
       data-testid="hero-section"
       className="relative mt-6 overflow-hidden rounded-3xl border border-white/10 sm:mt-8"
     >
-      <motion.img
-        data-testid="hero-portrait"
-        src={IMAGES.hero}
-        alt="Kyle-Terin Phillip at a live show"
-        style={{ y: imgY, scale: 1.15 }}
-        className="absolute inset-0 h-full w-full object-cover object-[72%_center]"
-      />
+      <motion.div data-testid="hero-portrait" style={{ y: imgY, scale: 1.15 }} className="absolute inset-0">
+        {IMAGES.hero.map((photo, i) => (
+          <img
+            key={photo.src}
+            src={photo.src}
+            alt={i === active ? photo.alt : ""}
+            aria-hidden={i !== active}
+            loading={i === 0 ? "eager" : "lazy"}
+            style={{ objectPosition: photo.position }}
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1400ms] ease-in-out ${
+              i === active ? "opacity-100" : "opacity-0"
+            }`}
+          />
+        ))}
+      </motion.div>
       <div className="absolute inset-0 bg-gradient-to-r from-[#0A0A0C]/95 via-[#0A0A0C]/65 to-[#0A0A0C]/20" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0C] via-transparent to-[#0A0A0C]/30" />
 

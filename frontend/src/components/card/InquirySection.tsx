@@ -7,6 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import Reveal from "./Reveal";
 import { apiPost } from "@/lib/api";
 import { IMAGES, PRODUCTION_TYPES } from "@/lib/cardData";
+import { useRotation } from "@/lib/useRotation";
 
 interface Inquiry {
   id: string;
@@ -26,6 +27,7 @@ export default function InquirySection() {
   const [type, setType] = useState(PRODUCTION_TYPES[0]);
   const [dates, setDates] = useState("");
   const [message, setMessage] = useState("");
+  const active = useRotation(IMAGES.portrait.length, 7000);
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -56,12 +58,22 @@ export default function InquirySection() {
       <Reveal>
         <div className="grid grid-cols-1 overflow-hidden rounded-3xl border border-white/10 bg-[#121216] sm:grid-cols-12">
           <div className="relative sm:col-span-5">
-            <img
-              data-testid="inquiry-portrait"
-              src={IMAGES.portrait}
-              alt="Kyle-Terin Phillip"
-              className="block h-auto w-full"
-            />
+            {/* Fixed frame so photos of different shapes can rotate without the layout jumping. */}
+            <div data-testid="inquiry-portrait" className="relative aspect-[4/5] w-full overflow-hidden">
+              {IMAGES.portrait.map((photo, i) => (
+                <img
+                  key={photo.src}
+                  src={photo.src}
+                  alt={i === active ? photo.alt : ""}
+                  aria-hidden={i !== active}
+                  loading="lazy"
+                  style={{ objectPosition: photo.position }}
+                  className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1400ms] ease-in-out ${
+                    i === active ? "opacity-100" : "opacity-0"
+                  }`}
+                />
+              ))}
+            </div>
             <div className="pointer-events-none absolute inset-2 rounded-2xl border border-amber-500/25" />
           </div>
           <div className="flex flex-col items-start justify-center gap-6 p-8 sm:col-span-7 sm:p-12">

@@ -23,9 +23,24 @@ export const CARD = {
   vcfFilename: "kyle-terin-phillip.vcf",
 };
 
-export const IMAGES = {
-  hero: "https://customer-assets-rejwkqb3.emergentagent.net/job_coord-card/artifacts/nkat7wn2_image-57~2.webp",
-  portrait: "https://customer-assets-rejwkqb3.emergentagent.net/job_coord-card/artifacts/21edooms_20260816_110144.webp",
+// Photos live in /public/photos so they can't disappear with an outside host.
+// `position` is the CSS object-position that keeps Kyle-Terin in frame when cropped.
+export interface Photo {
+  src: string;
+  alt: string;
+  position: string;
+}
+
+export const IMAGES: { hero: Photo[]; portrait: Photo[] } = {
+  hero: [
+    { src: "/photos/hero-1.webp", alt: "Kyle-Terin Phillip backstage", position: "50% 18%" },
+    { src: "/photos/hero-2.webp", alt: "Kyle-Terin Phillip running The Female Quotient brunch at AWS re:Invent", position: "62% 30%" },
+    { src: "/photos/hero-3.webp", alt: "Kyle-Terin Phillip on stage at a club show", position: "88% 35%" },
+  ],
+  portrait: [
+    { src: "/photos/portrait-1.webp", alt: "Portrait of Kyle-Terin Phillip", position: "42% 30%" },
+    { src: "/photos/portrait-2.webp", alt: "Kyle-Terin Phillip", position: "50% 25%" },
+  ],
 };
 
 export const MARQUEE_ITEMS = [
