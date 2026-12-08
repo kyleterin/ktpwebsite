@@ -25,6 +25,7 @@ export const CARD = {
 
 // Photos live in /public/photos so they can't disappear with an outside host.
 // `position` is the CSS object-position that keeps Kyle-Terin in frame when cropped.
+// Hero photos are pre-cropped so the face sits at 75% / 32%, right of the headline.
 export interface Photo {
   src: string;
   alt: string;
@@ -33,9 +34,9 @@ export interface Photo {
 
 export const IMAGES: { hero: Photo[]; portrait: Photo[] } = {
   hero: [
-    { src: "/photos/hero-1.webp", alt: "Kyle-Terin Phillip backstage", position: "50% 18%" },
-    { src: "/photos/hero-2.webp", alt: "Kyle-Terin Phillip running The Female Quotient brunch at AWS re:Invent", position: "62% 30%" },
-    { src: "/photos/hero-3.webp", alt: "Kyle-Terin Phillip on stage at a club show", position: "88% 35%" },
+    { src: "/photos/hero-1.webp", alt: "Kyle-Terin Phillip backstage", position: "75% 32%" },
+    { src: "/photos/hero-2.webp", alt: "Kyle-Terin Phillip running The Female Quotient brunch at AWS re:Invent", position: "75% 32%" },
+    { src: "/photos/hero-3.webp", alt: "Kyle-Terin Phillip on stage at a club show", position: "75% 32%" },
   ],
   portrait: [
     { src: "/photos/portrait-1.webp", alt: "Portrait of Kyle-Terin Phillip", position: "42% 30%" },
