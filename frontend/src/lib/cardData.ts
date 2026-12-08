@@ -19,7 +19,7 @@ export const CARD = {
   linkedinHandle: "in/kyle-terin-phillip",
   booking: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Intro%20Call%20%E2%80%94%20Kyle-Terin%20Phillip&details=15-minute%20intro%20call%20to%20scope%20your%20project.&add=kyle.terin@gmail.com",
   bookingHandle: "Google Calendar invite",
-  note: "High-profile client support, live events & experiential, brand partnerships — Las Vegas based, travel ready.",
+  note: "High-profile client support & artist relations, live events & experiential, brand partnerships — Las Vegas based, travel ready.",
   vcfFilename: "kyle-terin-phillip.vcf",
 };
 
@@ -73,8 +73,8 @@ export interface Pillar {
 export const PILLARS: Pillar[] = [
   {
     key: "client-support",
-    title: "High-Profile Client Support",
-    line: "Discreet, ahead-of-the-ask support for multi-platinum headliners, a billionaire tech founder and Fortune 500 C-suite, and FIFA leadership: travel, schedules, transport and everything backstage.",
+    title: "High-Profile Clients & Artist Relations",
+    line: "Artist relations and discreet, ahead-of-the-ask support for multi-platinum headliners, a billionaire tech founder and Fortune 500 C-suite, and FIFA leadership: travel, schedules, transport and everything backstage.",
     credits: ["Vegas residencies — artist support", "Oracle AI World — founder & C-suite", "Samsung CES — VIP PA", "Copa América — FIFA/CONMEBOL transport"],
   },
   {
@@ -96,6 +96,7 @@ export const PRODUCTION_TYPES = [
   "Corporate Keynote",
   "Experiential / Brand",
   "High-Profile Client Support",
+  "Artist Relations",
   "Creative / Design",
   "Something Else",
 ];

@@ -47,14 +47,14 @@ story = [
         "operations across stadium tours, Las Vegas residencies, festivals, aircraft unveilings and flagship "
         "corporate conferences. Trusted with direct, discreet support for multi-platinum headlining artists, a "
         "billionaire tech founder and Fortune 500 executive leadership, a global company's founder and CEO, and "
-        "FIFA/CONMEBOL officials. Proven in VIP logistics, artist "
-        "relations, brand activations and on-site problem-solving for events with over 500,000 attendees.",
+        "FIFA/CONMEBOL officials. Proven in artist relations, VIP "
+        "logistics, brand activations and on-site problem-solving for events with over 500,000 attendees.",
         body),
 
     section("High-Profile Client Support"),
     *bullets([
-        "<b>Multi-platinum headlining artists</b> &#8212; on-site needs, transport and backstage requests "
-        "across Las Vegas residencies and arena shows",
+        "<b>Multi-platinum headlining artists</b> &#8212; artist relations: on-site needs, transport and backstage "
+        "requests across Las Vegas residencies and arena shows",
         "<b>Billionaire tech founder &amp; Fortune 500 C-suite</b> &#8212; VIP movements, show flow and "
         "executive-facing production at a flagship global conference",
         "<b>Founder &amp; CEO of a global workplace-equality company</b> &#8212; CEO assistant and assistant "
@@ -66,7 +66,7 @@ story = [
 
     section("Core Expertise"),
     Paragraph(DOT.join([
-        "High-Profile Client Support", "Executive &amp; Artist Relations", "VIP Logistics",
+        "High-Profile Client Support", "Artist Relations", "Artist Hospitality", "Executive Support", "VIP Logistics",
         "Experiential &amp; Brand Activations", "Brand Partnerships", "Tour &amp; Production Management",
         "Transportation Coordination", "Crisis Resolution", "Discretion",
     ]), body),
@@ -89,13 +89,14 @@ story = [
 
 majors = [
     ("New Kids On The Block Residency &#8212; Las Vegas, NV", "Production Assistant / Runner | 2025&#8211;2026 (Ongoing)",
-     "Directly assist members of the multi-platinum headlining group with on-site needs, transport coordination "
-     "and backstage requests, alongside daily show operations and VIP logistics."),
+     "Artist relations and direct assistance for members of the multi-platinum headlining group: on-site needs, "
+     "transport coordination and backstage requests, alongside daily show operations and VIP logistics."),
     ("Oracle AI World (formerly Oracle CloudWorld) &#8212; Las Vegas, NV (INVNT)", "Production Coordinator | 2024&#8211;2026",
      "Direct support to the company's billionaire co-founder and Fortune 500 executive leadership, coordinating "
      "VIP movements, show flows and executive-facing production for the flagship conference."),
     ("Pitbull Residency &#8212; BleuLive Theater, Las Vegas, NV", "Production Runner / Production Assistant | Nov 2024 &#8211; Present",
-     "Primary point of contact for artist needs during an ongoing 100+ show residency at a 3,800-seat venue."),
+     "Artist relations: primary point of contact for artist needs during an ongoing 100+ show residency at a "
+     "3,800-seat venue."),
     ("Bruno Mars NYE &#8212; T-Mobile Arena, Las Vegas, NV", "Coordination Assistant | Dec 2025",
      "VIP logistics and coordination for a high-profile New Year's Eve performance at a 20,000-seat arena."),
     ("Beyonc&#233;: COWBOY CARTER TOUR &#8212; Allegiant Stadium, Las Vegas, NV", "Production Runner | Jul 27, 2025",
