@@ -78,9 +78,12 @@ story = [
         "The Female Quotient at CES 2027 &#8212; Assistant Coordinator &amp; CEO Assistant, Jan 2027",
         "Countdown NYE (Insomniac, NOS Event Center, San Bernardino) &#8212; Production Runner, "
         "Dec 31, 2026 &#8211; Jan 1, 2027",
+        "Riot Games at the Los Angeles Zoo &#8212; Production Assistant, Dec 16, 2026",
         "Creed &#8220;Creedmas&#8221; (BleauLive Theater, Fontainebleau) &#8212; Production Runner, Dec 2026",
-        "Riot Games at the Los Angeles Zoo &#8212; Production Assistant, upcoming",
         "The Female Quotient at AWS re:Invent &#8212; Assistant Coordinator &amp; CEO Assistant, 2026",
+        "Latin Grammys (MGM Grand Garden Arena) &#8212; Production Team Assistant, Nov 2026",
+        "SyberJet World &#8212; SJ36 aircraft unveiling at NBAA-BACE (Henderson Executive Airport) &#8212; "
+        "Producer's Assistant, Oct 2026",
     ]),
 
     section("Selected Major Productions"),
