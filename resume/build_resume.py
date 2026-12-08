@@ -44,9 +44,10 @@ story = [
     section("Summary"),
     Paragraph(
         "Production coordinator and high-profile client assistant with over three years in entertainment "
-        "operations across stadium tours, Las Vegas residencies, festivals and flagship corporate conferences. "
-        "Trusted with direct, discreet support for multi-platinum headlining artists, a billionaire tech founder "
-        "and Fortune 500 executive leadership, and FIFA/CONMEBOL officials. Proven in VIP logistics, artist "
+        "operations across stadium tours, Las Vegas residencies, festivals, aircraft unveilings and flagship "
+        "corporate conferences. Trusted with direct, discreet support for multi-platinum headlining artists, a "
+        "billionaire tech founder and Fortune 500 executive leadership, a global company's founder and CEO, and "
+        "FIFA/CONMEBOL officials. Proven in VIP logistics, artist "
         "relations, brand activations and on-site problem-solving for events with over 500,000 attendees.",
         body),
 
@@ -56,6 +57,8 @@ story = [
         "across Las Vegas residencies and arena shows",
         "<b>Billionaire tech founder &amp; Fortune 500 C-suite</b> &#8212; VIP movements, show flow and "
         "executive-facing production at a flagship global conference",
+        "<b>Founder &amp; CEO of a global workplace-equality company</b> &#8212; CEO assistant and assistant "
+        "coordinator at AWS re:Invent and CES",
         "<b>FIFA / CONMEBOL leadership</b> &#8212; lead driver and VIP transport for international "
         "football officials during Copa Am&#233;rica",
         "<b>Global tech-brand VIPs</b> &#8212; core-team VIP personal assistant at CES",
@@ -67,6 +70,18 @@ story = [
         "Experiential &amp; Brand Activations", "Brand Partnerships", "Tour &amp; Production Management",
         "Transportation Coordination", "Crisis Resolution", "Discretion",
     ]), body),
+
+    # Newest work goes here. When a booked gig is done, leave it here until it is pushed
+    # out by newer ones, then move it into its category section below.
+    section("Recent &amp; Upcoming"),
+    *bullets([
+        "The Female Quotient at CES 2027 &#8212; Assistant Coordinator &amp; CEO Assistant, Jan 2027",
+        "Countdown NYE (Insomniac, NOS Event Center, San Bernardino) &#8212; Production Runner, "
+        "Dec 31, 2026 &#8211; Jan 1, 2027",
+        "Creed &#8220;Creedmas&#8221; (BleauLive Theater, Fontainebleau) &#8212; Production Runner, Dec 2026",
+        "Riot Games at the Los Angeles Zoo &#8212; Production Assistant, upcoming",
+        "The Female Quotient at AWS re:Invent &#8212; Assistant Coordinator &amp; CEO Assistant, 2026",
+    ]),
 
     section("Selected Major Productions"),
 ]
@@ -125,7 +140,6 @@ story += [
     ]),
     section("Corporate, Brand &amp; Sporting Events"),
     *bullets([
-        "The Female Quotient at AWS re:Invent &#8212; Event Production, 2026 (FQ women's luncheon and events)",
         "AKJOHNSTON &#8212; Operations &amp; Asset Logistics Specialist, 2026&#8211;Present (equipment tracking, staging, resource deployment)",
         "NicVans &#215; Dove Men @ LIV Beach &#8212; Production Assistant, Aug 2026",
         "CES 2026 (Marriott Media) &#8212; Production Assistant, Jan 2026",

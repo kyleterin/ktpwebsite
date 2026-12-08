@@ -57,6 +57,8 @@ export const MARQUEE_ITEMS = [
   "SOFI STADIUM",
   "SAMSUNG CES",
   "THE FEMALE QUOTIENT × AWS RE:INVENT",
+  "SYBERJET × NBAA-BACE",
+  "LATIN GRAMMYS",
 ];
 
 // The three things Kyle-Terin sells. Credits name events, not the people assisted,
@@ -79,13 +81,13 @@ export const PILLARS: Pillar[] = [
     key: "events",
     title: "Events & Experiential",
     line: "Production coordination from load-in to last call, across stadiums, residencies, festivals and keynotes.",
-    credits: ["Kendrick Lamar — The Pop Out", "Cowboy Carter Tour", "EDC", "iHeartRadio Music Festival"],
+    credits: ["Kendrick Lamar — The Pop Out", "Cowboy Carter Tour", "Latin Grammys", "EDC", "iHeartRadio Music Festival"],
   },
   {
     key: "brand",
     title: "Brand, Culture & Creative",
     line: "Brand partnerships and culture-led activations, with the creative eye to make them look right.",
-    credits: ["Dove Men × NicVans at LIV Beach", "Jack's Garage × McLaren — F1 Las Vegas", "The Female Quotient at AWS re:Invent"],
+    credits: ["SyberJet SJ36 unveiling — NBAA-BACE", "Dove Men × NicVans at LIV Beach", "Jack's Garage × McLaren — F1 Las Vegas", "The Female Quotient at AWS re:Invent"],
   },
 ];
 
